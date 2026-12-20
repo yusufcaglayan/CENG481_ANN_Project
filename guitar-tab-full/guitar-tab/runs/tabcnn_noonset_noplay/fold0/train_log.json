@@ -1,0 +1,427 @@
+{
+ "cfg": {
+  "arch": "tabcnn",
+  "rnn": true,
+  "onset": false,
+  "play_weight": 0.0,
+  "aug": true,
+  "test_player": 0
+ },
+ "log": [
+  {
+   "epoch": 0,
+   "ce": 1.0312799594896225,
+   "val_ce": 0.6515607923269272,
+   "val_tab_f": 0.4710356405551967,
+   "val_pitch_f": 0.6115495607192897,
+   "sec": 123.08343958854675
+  },
+  {
+   "epoch": 1,
+   "ce": 0.5873766218304939,
+   "val_ce": 0.5087619736790657,
+   "val_tab_f": 0.5969976712286799,
+   "val_pitch_f": 0.7524737141419473,
+   "sec": 122.46193838119507
+  },
+  {
+   "epoch": 2,
+   "ce": 0.5276900324065362,
+   "val_ce": 0.4928463404377302,
+   "val_tab_f": 0.6018886771296568,
+   "val_pitch_f": 0.7521232070188755,
+   "sec": 122.43844628334045
+  },
+  {
+   "epoch": 3,
+   "ce": 0.49971749151454253,
+   "val_ce": 0.4752672220269839,
+   "val_tab_f": 0.6239770287684885,
+   "val_pitch_f": 0.7736864415853115,
+   "sec": 122.4757068157196
+  },
+  {
+   "epoch": 4,
+   "ce": 0.48150669415588576,
+   "val_ce": 0.4585787224272887,
+   "val_tab_f": 0.6435084047947822,
+   "val_pitch_f": 0.7880225146335237,
+   "sec": 122.37291932106018
+  },
+  {
+   "epoch": 5,
+   "ce": 0.4660348253481833,
+   "val_ce": 0.4447972908616066,
+   "val_tab_f": 0.6578681973883829,
+   "val_pitch_f": 0.7762181354177151,
+   "sec": 122.40633916854858
+  },
+  {
+   "epoch": 6,
+   "ce": 0.45390132679353895,
+   "val_ce": 0.4579929235080878,
+   "val_tab_f": 0.6556552366092596,
+   "val_pitch_f": 0.7823429153197307,
+   "sec": 122.38041186332703
+  },
+  {
+   "epoch": 7,
+   "ce": 0.44236222732707364,
+   "val_ce": 0.44331128026048344,
+   "val_tab_f": 0.6764174883626424,
+   "val_pitch_f": 0.8034330210372376,
+   "sec": 122.33843755722046
+  },
+  {
+   "epoch": 8,
+   "ce": 0.4328367871701565,
+   "val_ce": 0.4296491305033366,
+   "val_tab_f": 0.6838142290552756,
+   "val_pitch_f": 0.7995887822402081,
+   "sec": 122.40532660484314
+  },
+  {
+   "epoch": 9,
+   "ce": 0.42195236541883413,
+   "val_ce": 0.4236027292907238,
+   "val_tab_f": 0.6944022655679931,
+   "val_pitch_f": 0.7892216652645391,
+   "sec": 122.4358389377594
+  },
+  {
+   "epoch": 10,
+   "ce": 0.4131385875327508,
+   "val_ce": 0.4215398445725441,
+   "val_tab_f": 0.6910534626726358,
+   "val_pitch_f": 0.7814428846374047,
+   "sec": 122.42236375808716
+  },
+  {
+   "epoch": 11,
+   "ce": 0.40659889975167296,
+   "val_ce": 0.42062340304255486,
+   "val_tab_f": 0.6971216962481174,
+   "val_pitch_f": 0.8007498440407249,
+   "sec": 122.28178405761719
+  },
+  {
+   "epoch": 12,
+   "ce": 0.3992231807211781,
+   "val_ce": 0.41055829674005506,
+   "val_tab_f": 0.7107580515982168,
+   "val_pitch_f": 0.8151589672837645,
+   "sec": 122.27748322486877
+  },
+  {
+   "epoch": 13,
+   "ce": 0.39344934269290444,
+   "val_ce": 0.41535327583551407,
+   "val_tab_f": 0.7160521678831299,
+   "val_pitch_f": 0.8199403124892367,
+   "sec": 122.36280155181885
+  },
+  {
+   "epoch": 14,
+   "ce": 0.3869391278080318,
+   "val_ce": 0.39664700875679654,
+   "val_tab_f": 0.7247315282243141,
+   "val_pitch_f": 0.8021939856772288,
+   "sec": 122.35292768478394
+  },
+  {
+   "epoch": 15,
+   "ce": 0.38219922990597727,
+   "val_ce": 0.4000596307218075,
+   "val_tab_f": 0.7255012468125075,
+   "val_pitch_f": 0.8121422020077491,
+   "sec": 122.42478823661804
+  },
+  {
+   "epoch": 16,
+   "ce": 0.37739646785399494,
+   "val_ce": 0.3970386611918608,
+   "val_tab_f": 0.731553092627107,
+   "val_pitch_f": 0.8078797301887143,
+   "sec": 122.58622646331787
+  },
+  {
+   "epoch": 17,
+   "ce": 0.37336492199269705,
+   "val_ce": 0.392578166971604,
+   "val_tab_f": 0.7399936566802541,
+   "val_pitch_f": 0.8152551097753624,
+   "sec": 122.51547145843506
+  },
+  {
+   "epoch": 18,
+   "ce": 0.36913258919630515,
+   "val_ce": 0.4045200598736604,
+   "val_tab_f": 0.731769292874399,
+   "val_pitch_f": 0.8089846751363847,
+   "sec": 122.4261040687561
+  },
+  {
+   "epoch": 19,
+   "ce": 0.36560251154100804,
+   "val_ce": 0.4150765463709831,
+   "val_tab_f": 0.7262605650276298,
+   "val_pitch_f": 0.8048537942708778,
+   "sec": 122.53084444999695
+  },
+  {
+   "epoch": 20,
+   "ce": 0.3622159555440059,
+   "val_ce": 0.3875049057106177,
+   "val_tab_f": 0.751119254219496,
+   "val_pitch_f": 0.8174678270907644,
+   "sec": 122.52915978431702
+  },
+  {
+   "epoch": 21,
+   "ce": 0.3601416680590271,
+   "val_ce": 0.3908781563242277,
+   "val_tab_f": 0.7435614785102517,
+   "val_pitch_f": 0.8143893468973424,
+   "sec": 122.55093502998352
+  },
+  {
+   "epoch": 22,
+   "ce": 0.3573747578331882,
+   "val_ce": 0.3986690156161785,
+   "val_tab_f": 0.7368792192616279,
+   "val_pitch_f": 0.8101613213210854,
+   "sec": 122.54145312309265
+  },
+  {
+   "epoch": 23,
+   "ce": 0.3541298394312944,
+   "val_ce": 0.39459398289521536,
+   "val_tab_f": 0.7463022339491087,
+   "val_pitch_f": 0.8221983015437561,
+   "sec": 122.4983811378479
+  },
+  {
+   "epoch": 24,
+   "ce": 0.35199534805382,
+   "val_ce": 0.3963164694607258,
+   "val_tab_f": 0.7410417420647143,
+   "val_pitch_f": 0.8053498710287049,
+   "sec": 122.65960669517517
+  },
+  {
+   "epoch": 25,
+   "ce": 0.3442773914626797,
+   "val_ce": 0.3904075173040231,
+   "val_tab_f": 0.7501583653470194,
+   "val_pitch_f": 0.8172725753527785,
+   "sec": 122.53661346435547
+  },
+  {
+   "epoch": 26,
+   "ce": 0.3432652143871083,
+   "val_ce": 0.3845837414264679,
+   "val_tab_f": 0.7531698640859835,
+   "val_pitch_f": 0.8185466601976389,
+   "sec": 122.44263648986816
+  },
+  {
+   "epoch": 27,
+   "ce": 0.341993996706765,
+   "val_ce": 0.39035796994964284,
+   "val_tab_f": 0.7527957918694411,
+   "val_pitch_f": 0.8187007847942644,
+   "sec": 122.41860246658325
+  },
+  {
+   "epoch": 28,
+   "ce": 0.3411828019582402,
+   "val_ce": 0.3927655061086019,
+   "val_tab_f": 0.7476576935921436,
+   "val_pitch_f": 0.8152605717085482,
+   "sec": 122.47970175743103
+  },
+  {
+   "epoch": 29,
+   "ce": 0.3404010917676989,
+   "val_ce": 0.39682130292057993,
+   "val_tab_f": 0.7458306565501277,
+   "val_pitch_f": 0.8101114301414801,
+   "sec": 122.45726561546326
+  },
+  {
+   "epoch": 30,
+   "ce": 0.33885059046470906,
+   "val_ce": 0.39615213895837464,
+   "val_tab_f": 0.7491845050963497,
+   "val_pitch_f": 0.8156441579862777,
+   "sec": 122.45623683929443
+  },
+  {
+   "epoch": 31,
+   "ce": 0.3354201441454461,
+   "val_ce": 0.3870312886933486,
+   "val_tab_f": 0.7561150935764613,
+   "val_pitch_f": 0.8189437311352818,
+   "sec": 122.43716239929199
+  },
+  {
+   "epoch": 32,
+   "ce": 0.3344462664840776,
+   "val_ce": 0.38634419764081634,
+   "val_tab_f": 0.7568558030267558,
+   "val_pitch_f": 0.8177568428691191,
+   "sec": 122.51716303825378
+  },
+  {
+   "epoch": 33,
+   "ce": 0.3339700209515174,
+   "val_ce": 0.38645353987812997,
+   "val_tab_f": 0.7573778211493268,
+   "val_pitch_f": 0.8175988960670769,
+   "sec": 122.49383687973022
+  },
+  {
+   "epoch": 34,
+   "ce": 0.3331055769225216,
+   "val_ce": 0.3907159887254238,
+   "val_tab_f": 0.7564460276777686,
+   "val_pitch_f": 0.8187201329936606,
+   "sec": 122.47294425964355
+  },
+  {
+   "epoch": 35,
+   "ce": 0.3316659442604045,
+   "val_ce": 0.38647889470060665,
+   "val_tab_f": 0.7609943197640516,
+   "val_pitch_f": 0.8235937920989941,
+   "sec": 122.54590964317322
+  },
+  {
+   "epoch": 36,
+   "ce": 0.3312843615365455,
+   "val_ce": 0.3875219906369845,
+   "val_tab_f": 0.7606925090355108,
+   "val_pitch_f": 0.8238741874593353,
+   "sec": 122.50106835365295
+  },
+  {
+   "epoch": 37,
+   "ce": 0.33089762948967916,
+   "val_ce": 0.3906803116202354,
+   "val_tab_f": 0.7576270883250643,
+   "val_pitch_f": 0.8209484669993968,
+   "sec": 122.46447491645813
+  },
+  {
+   "epoch": 38,
+   "ce": 0.33079378337354004,
+   "val_ce": 0.39242046177387235,
+   "val_tab_f": 0.7575897713642379,
+   "val_pitch_f": 0.8208710145786969,
+   "sec": 122.53225231170654
+  },
+  {
+   "epoch": 39,
+   "ce": 0.3294528008955519,
+   "val_ce": 0.3902321395774682,
+   "val_tab_f": 0.758789758062824,
+   "val_pitch_f": 0.8210655964134731,
+   "sec": 122.38111877441406
+  }
+ ],
+ "best_val_tab_f": 0.7606078408693511,
+ "val_files": [
+  "data/features\\01_BN1-129-Eb_comp_aug0.npz",
+  "data/features\\01_BN2-131-B_comp_aug0.npz",
+  "data/features\\01_BN3-154-E_comp_aug0.npz",
+  "data/features\\01_BN3-154-E_solo_aug0.npz",
+  "data/features\\01_Funk3-112-C#_comp_aug0.npz",
+  "data/features\\01_SS1-100-C#_comp_aug0.npz",
+  "data/features\\02_Funk1-114-Ab_solo_aug0.npz",
+  "data/features\\02_Funk3-112-C#_comp_aug0.npz",
+  "data/features\\02_Jazz1-130-D_comp_aug0.npz",
+  "data/features\\02_SS3-84-Bb_comp_aug0.npz",
+  "data/features\\03_Funk2-119-G_solo_aug0.npz",
+  "data/features\\03_Funk3-98-A_comp_aug0.npz",
+  "data/features\\03_Rock1-130-A_comp_aug0.npz",
+  "data/features\\03_Rock2-142-D_solo_aug0.npz",
+  "data/features\\03_Rock3-117-Bb_comp_aug0.npz",
+  "data/features\\03_SS2-107-Ab_comp_aug0.npz",
+  "data/features\\03_SS2-107-Ab_solo_aug0.npz",
+  "data/features\\04_BN1-129-Eb_solo_aug0.npz",
+  "data/features\\04_BN1-147-Gb_comp_aug0.npz",
+  "data/features\\04_Funk2-108-Eb_comp_aug0.npz",
+  "data/features\\04_Jazz2-110-Bb_comp_aug0.npz",
+  "data/features\\04_Rock1-90-C#_comp_aug0.npz",
+  "data/features\\04_Rock3-148-C_solo_aug0.npz",
+  "data/features\\04_SS1-100-C#_comp_aug0.npz",
+  "data/features\\04_SS1-68-E_comp_aug0.npz",
+  "data/features\\04_SS3-98-C_comp_aug0.npz",
+  "data/features\\05_Funk1-114-Ab_solo_aug0.npz",
+  "data/features\\05_Funk2-108-Eb_solo_aug0.npz",
+  "data/features\\05_Jazz2-187-F#_solo_aug0.npz",
+  "data/features\\05_Rock1-130-A_comp_aug0.npz"
+ ],
+ "test_files": [
+  "data/features\\00_BN1-129-Eb_comp_aug0.npz",
+  "data/features\\00_BN1-129-Eb_solo_aug0.npz",
+  "data/features\\00_BN1-147-Gb_comp_aug0.npz",
+  "data/features\\00_BN1-147-Gb_solo_aug0.npz",
+  "data/features\\00_BN2-131-B_comp_aug0.npz",
+  "data/features\\00_BN2-131-B_solo_aug0.npz",
+  "data/features\\00_BN2-166-Ab_comp_aug0.npz",
+  "data/features\\00_BN2-166-Ab_solo_aug0.npz",
+  "data/features\\00_BN3-119-G_comp_aug0.npz",
+  "data/features\\00_BN3-119-G_solo_aug0.npz",
+  "data/features\\00_BN3-154-E_comp_aug0.npz",
+  "data/features\\00_BN3-154-E_solo_aug0.npz",
+  "data/features\\00_Funk1-114-Ab_comp_aug0.npz",
+  "data/features\\00_Funk1-114-Ab_solo_aug0.npz",
+  "data/features\\00_Funk1-97-C_comp_aug0.npz",
+  "data/features\\00_Funk1-97-C_solo_aug0.npz",
+  "data/features\\00_Funk2-108-Eb_comp_aug0.npz",
+  "data/features\\00_Funk2-108-Eb_solo_aug0.npz",
+  "data/features\\00_Funk2-119-G_comp_aug0.npz",
+  "data/features\\00_Funk2-119-G_solo_aug0.npz",
+  "data/features\\00_Funk3-112-C#_comp_aug0.npz",
+  "data/features\\00_Funk3-112-C#_solo_aug0.npz",
+  "data/features\\00_Funk3-98-A_comp_aug0.npz",
+  "data/features\\00_Funk3-98-A_solo_aug0.npz",
+  "data/features\\00_Jazz1-130-D_comp_aug0.npz",
+  "data/features\\00_Jazz1-130-D_solo_aug0.npz",
+  "data/features\\00_Jazz1-200-B_comp_aug0.npz",
+  "data/features\\00_Jazz1-200-B_solo_aug0.npz",
+  "data/features\\00_Jazz2-110-Bb_comp_aug0.npz",
+  "data/features\\00_Jazz2-110-Bb_solo_aug0.npz",
+  "data/features\\00_Jazz2-187-F#_comp_aug0.npz",
+  "data/features\\00_Jazz2-187-F#_solo_aug0.npz",
+  "data/features\\00_Jazz3-137-Eb_comp_aug0.npz",
+  "data/features\\00_Jazz3-137-Eb_solo_aug0.npz",
+  "data/features\\00_Jazz3-150-C_comp_aug0.npz",
+  "data/features\\00_Jazz3-150-C_solo_aug0.npz",
+  "data/features\\00_Rock1-130-A_comp_aug0.npz",
+  "data/features\\00_Rock1-130-A_solo_aug0.npz",
+  "data/features\\00_Rock1-90-C#_comp_aug0.npz",
+  "data/features\\00_Rock1-90-C#_solo_aug0.npz",
+  "data/features\\00_Rock2-142-D_comp_aug0.npz",
+  "data/features\\00_Rock2-142-D_solo_aug0.npz",
+  "data/features\\00_Rock2-85-F_comp_aug0.npz",
+  "data/features\\00_Rock2-85-F_solo_aug0.npz",
+  "data/features\\00_Rock3-117-Bb_comp_aug0.npz",
+  "data/features\\00_Rock3-117-Bb_solo_aug0.npz",
+  "data/features\\00_Rock3-148-C_comp_aug0.npz",
+  "data/features\\00_Rock3-148-C_solo_aug0.npz",
+  "data/features\\00_SS1-100-C#_comp_aug0.npz",
+  "data/features\\00_SS1-100-C#_solo_aug0.npz",
+  "data/features\\00_SS1-68-E_comp_aug0.npz",
+  "data/features\\00_SS1-68-E_solo_aug0.npz",
+  "data/features\\00_SS2-107-Ab_comp_aug0.npz",
+  "data/features\\00_SS2-107-Ab_solo_aug0.npz",
+  "data/features\\00_SS2-88-F_comp_aug0.npz",
+  "data/features\\00_SS2-88-F_solo_aug0.npz",
+  "data/features\\00_SS3-84-Bb_comp_aug0.npz",
+  "data/features\\00_SS3-84-Bb_solo_aug0.npz",
+  "data/features\\00_SS3-98-C_comp_aug0.npz",
+  "data/features\\00_SS3-98-C_solo_aug0.npz"
+ ]
+}
